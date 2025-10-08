@@ -1,0 +1,11 @@
+openai
+langchain
+langchain-nvidia-ai-endpoints
+langchain-community
+faiss-cpu
+python-dotenv
+streamlit
+pypdf
+numpy
+numba
+jq
